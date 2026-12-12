@@ -1,4 +1,4 @@
-# Hola, soy Kelmer Obregón (`KelmerOC`)
+# Hola, soy Kelmer
 
 **Desarrollador Web & Full-Stack** · **React · TypeScript · Python (FastAPI) · Node.js (Fastify) · SQL**  
 Estudiante de Ingeniería de Sistemas e Informática en la **Universidad Continental** *(5.º ciclo concluido; ingresando a 6.º ciclo)* — Cusco, Perú.
