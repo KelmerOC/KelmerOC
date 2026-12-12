@@ -1,4 +1,4 @@
-# Hola, soy Kelmer
+# Hola, soy Kelmer Obregón (`KelmerOC`)
 
 **Desarrollador Web & Full-Stack** · **React · TypeScript · Python (FastAPI) · Node.js (Fastify) · SQL**  
 Estudiante de Ingeniería de Sistemas e Informática en la **Universidad Continental** *(5.º ciclo concluido; ingresando a 6.º ciclo)* — Cusco, Perú.
@@ -6,9 +6,8 @@ Estudiante de Ingeniería de Sistemas e Informática en la **Universidad Contine
 Construyo aplicaciones web rápidas, seguras y probadas en producción: desde interfaces interactivas con React/TypeScript, Three.js y GSAP hasta backends con FastAPI/SQLite WAL, scrapers con Playwright y despliegues en Cloudflare Pages y Oracle Cloud.
 
 - **Portafolio Web:** [portafolio-web-kelmer-dev.pages.dev](https://portafolio-web-kelmer-dev.pages.dev/)
+- **LinkedIn:** [linkedin.com/in/kelmer-obregon](https://www.linkedin.com/in/kelmer-obregon/)
 - **Contacto:** [kelmerobregonchoque@gmail.com](mailto:kelmerobregonchoque@gmail.com)
-<!-- Reemplaza la siguiente línea cuando actives o enlaces tu perfil público de LinkedIn -->
-<!-- - **LinkedIn:** [linkedin.com/in/tu-usuario](https://www.linkedin.com/in/tu-usuario) -->
 
 ---
 
